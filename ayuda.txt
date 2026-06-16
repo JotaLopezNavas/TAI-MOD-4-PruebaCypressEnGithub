@@ -1,0 +1,3 @@
+**Instalar Cypress:** Instala el framework como una dependencia de desarrollo con este comando:
+   ```bash
+   npm install cypress --save-dev

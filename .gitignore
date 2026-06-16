@@ -1,0 +1,7 @@
+# Dependencias de Node (No subirlas a GitHub)
+node_modules/
+
+# Evitar subir videos (suelen pesar demasiado para GitHub)
+cypress/videos/
+
+# NOTA: Dejamos fuera 'cypress/screenshots/' para que Git SÍ pueda subir tus evidencias de imagen
